@@ -61,16 +61,28 @@ function displayProducts(products) {
         container.appendChild(productElement);
     });
 
-    
-
 }
 
+window.onload = () => {
+    const allProductsContainer = document.querySelector('#all-products');
+    let status = 'idle';
 
+    window.onscroll = () => {
+        const top = allProductsContainer.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        const scrollY = window.scrollY;
 
-loadProducts();
+        const position = top - (windowHeight + scrollY);
 
-// Simulate heavy operation. It could be a complex price calculation.
-for (let i = 0; i < 10000000; i++) {
-    const temp = Math.sqrt(i) * Math.sqrt(i);
+        if (status === 'idle' && position <= 0) {
+            loadProducts();
+            status = 'fetching';
+
+            // Simulate heavy operation. It could be a complex price calculation.
+            for (let i = 0; i < 10000000; i++) {
+                const temp = Math.sqrt(i) * Math.sqrt(i);
+            }
+        }
+    }
 }
 
