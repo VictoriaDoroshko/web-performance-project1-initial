@@ -1,9 +1,38 @@
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/Heebo-Regular.ttf') format('truetype');
+}
 
+@font-face {
+  font-family: 'Heebo';
+  font-style: light;
+  font-weight: 300;
+  font-display: swap;
+  src: url('fonts/Heebo-Light.ttf') format('truetype');
+}
 
+@font-face {
+  font-family: 'Heebo';
+  font-style: medium;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/Heebo-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Heebo';
+  font-style: bold;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/Heebo-Bold.ttf') format('truetype');
+}
 
 body {
     margin: 0;
-    font-family: 'Heebo';
+    font-family: 'Heebo', sans-serif;
     padding-top: 80px;
 }
 
