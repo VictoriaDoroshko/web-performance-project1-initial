@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'Heebo';
-  font-style: light;
+  font-style: normal;
   font-weight: 300;
   font-display: swap;
   src: url('fonts/Heebo-Light.ttf') format('truetype');
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'Heebo';
-  font-style: medium;
+  font-style: normal;
   font-weight: 600;
   font-display: swap;
   src: url('fonts/Heebo-Medium.ttf') format('truetype');
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: 'Heebo';
-  font-style: bold;
+  font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url('fonts/Heebo-Bold.ttf') format('truetype');
